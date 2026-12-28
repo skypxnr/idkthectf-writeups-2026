@@ -1,3 +1,5 @@
+![p53ud0p4n1c — idktheCTF 2026 Banner](assets/banner.png)
+
 # idktheCTF 2026 — Team `p53ud0p4n1c`
 
 ![Rank](https://img.shields.io/badge/Rank-33rd-gold?style=for-the-badge)
@@ -272,6 +274,7 @@ Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground`
 
 ```text
 idkthectf-writeups-2026/
+├── assets/         # README banner image
 ├── crypto/         # Cryptography writeups (16)
 ├── forensics/      # Forensics writeups (1)
 ├── hash-puzzles/   # Hash Puzzles series writeups (6)
