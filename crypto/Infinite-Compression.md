@@ -2,7 +2,7 @@
 **Category:** Crypto
 
 ## Challenge
-only got a tiny 2752 byte file called `archive.icf`, no source code or binary, just a note about a research group compressing a huge dataset into a tiny file.
+only got a tiny 2752 byte file called `archive.icf`, no source code or binary, just a simple note about a research group compressing a huge dataset into a tiny file.
 
 ## What I tried
 after getting the 64 raw bytes out, xoring with `0x6d` still looked like total garbage (58/64 unique bytes, totally flat popcounts). honestly wasted way too long here trying everything on `raw` and `raw ^ 0x6d`: single byte ops, repeating xor keys (even indexed by `j%p`, `pr%p`, `off%p`), splitmix64, fmix64, fnv1a, crc32, sha256, md5, blake2b, rc4, lfsrs, python/java random, aes, chacha20, gf(2) bit-7 checks, single shifted affine masks, quadratic masks, all 0 hits.
