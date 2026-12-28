@@ -1,5 +1,5 @@
 # Hash Puzzles 10: Eightfold
-**Category:** Crypto *(under `hash puzzles` on the scoreboard)*
+**Category:** Crypto
 
 ## Challenge
 8 lanes (0..7), each taking a nonce `n` from `0` to `262143` (`2^18`), with `H(i, n) = SHA256(b"HP10|lane|" + bytes([i]) + BE32(n))[:9]` (72 bits). needed 8 distinct nonces, one per lane, whose hashes xor to 0, formatted as 5-char lowercase hex separated by commas.
