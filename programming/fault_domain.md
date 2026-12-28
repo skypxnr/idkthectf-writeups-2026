@@ -39,7 +39,7 @@ All kernel tables—processes, page tables, file descriptors, pipe endpoint coun
 - `DUP` and `FORK` share the same `OpenFile` ID (`ofds`), so duplicated or inherited file descriptors share their offset.
 - Files store sparse 64-byte `Chunk`s inside `Map<Chunk>`.
 - Pipes have an 8-byte ring/buffer (`buf[8]`), reader/writer reference counts (`readers`, `writers`), and their own persistent wait sets (`rwait`, `wwait`).
-- Each process tracks `Map<i64> ends` mapping `(pipeId * 2 + isWriter)` to how many descriptors it holds for that pipe end, making `CLOSE`, `FORK`, and `EXIT` updates straightforward.
+- Each process tracks `Map<i64> ends` mapping `(pipeId * 2 + isWriter)` to how many descriptors it holds for that pipe end, so `CLOSE`, `FORK`, and `EXIT` stay simple to update.
 
 ### 1.5 Scheduler & Wake-Ups
 - `st.ready` is a `Map<int>` keyed by monotonically increasing sequence numbers (`nextSeq`).

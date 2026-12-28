@@ -7,7 +7,7 @@
 
 > **idktheCTF 2026** · **December 26–28, 2026** · **4-Member Squad** · [Official Challenges](https://ctf.idktheflag.sh/challenges)
 
-An archival log and writeup index for **`p53ud0p4n1c`**'s run at [idktheCTF 2026](https://ctf.idktheflag.sh/challenges). Across 40 hours of competition, the team cleared **76 challenges** spanning cryptography, hash puzzles, reverse engineering, competitive programming, OSINT, forensics, pwn, web, and misc—finishing **33rd overall with 24,244 points**.
+Our team's solve log and writeups from [idktheCTF 2026](https://ctf.idktheflag.sh/challenges). We played for about 40 hours as a 4-person squad, solved **76 challenges** across crypto, hash puzzles, rev, programming, OSINT, forensics, pwn, web, and misc, and finished **33rd with 24,244 points**.
 
 ---
 
@@ -15,7 +15,7 @@ An archival log and writeup index for **`p53ud0p4n1c`**'s run at [idktheCTF 2026
 
 - [Roster](#roster)
 - [Score Breakdown & Writeup Coverage](#score-breakdown--writeup-coverage)
-- [Competition Highlights](#competition-highlights)
+- [How the Run Went](#how-the-run-went)
 - [Writeup Index](#writeup-index)
   - [Cryptography](#cryptography-crypto)
   - [Hash Puzzles](#hash-puzzles-hash-puzzles)
@@ -58,15 +58,15 @@ An archival log and writeup index for **`p53ud0p4n1c`**'s run at [idktheCTF 2026
 | `misc` | 2 | 60 | 0 / 2 | 0.0% |
 | **Total** | **76** | **24,244** | **41 / 76** | **53.9%** |
 
-**Highest-value solves still pending writeups:** `Hash Puzzles 12` (1,000), `No Common ground` (800), `Hash Puzzles 8` (600), `Ghost Machine` (500), `SigmaHash` (500), `Nighttime Shift` (500).
+Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground` (800), `Hash Puzzles 8` (600), `Ghost Machine` (500), `SigmaHash` (500), `Nighttime Shift` (500).
 
 ---
 
-## Competition Highlights
+## How the Run Went
 
-- **Opening Sprint (Dec 26, 09:59 AM–12:01 PM):** Within the first two hours, `p53ud0p4n1c` swept the `optimization` reverse-engineering ladder (`optimization0` → `optimizationfast`), knocked out early OSINT and classical crypto warm-ups, and stacked `Ghost Machine` (500) and `SigmaHash` (500).
-- **Mid-Event Momentum (Dec 26, Afternoon–Evening):** A deep cryptography push cleared `ADFGX_V2`, `Hill_Climbing`, `Personal_Bombe`, `Smooth_Paint`, `Polyleak`, `Committee_Uprising`, `Hidden Song`, and `Infinite Compression`, alongside `M1cro$oft` (500), `Resonance` (400), `Overhead` (500), `Relic Duel 1` (100), and `No_More_Crashes` (200).
-- **Day 2 Endurance Run (Dec 27):** Heavy algorithmic and cryptographic problem-solving took over—sweeping all **8 `programming` challenges** capped by `No Common ground` (800) and `Fault Domain` (1,000), clearing **9 `hash puzzles`** up to `Hash Puzzles 12` (1,000), and closing out `Stonkfish` (400) and `Hash Puzzles 9` (700) before the final `FEEDBACK` submission on December 28 at 1:47 AM.
+- **Opening Sprint (Dec 26, 9:59 AM–12:01 PM):** We swept the `optimization` rev ladder (`optimization0` → `optimizationfast`) right out of the gate, grabbed the early OSINT and classical crypto solves, and picked up `Ghost Machine` (500) and `SigmaHash` (500) before noon.
+- **Afternoon & Evening Push (Dec 26):** Heavy crypto stretch. We cleared `ADFGX_V2`, `Hill_Climbing`, `Personal_Bombe`, `Smooth_Paint`, `Polyleak`, `Committee_Uprising`, `Hidden Song`, and `Infinite Compression`, plus `M1cro$oft` (500), `Resonance` (400), `Overhead` (500), `Relic Duel 1` (100), and `No_More_Crashes` (200).
+- **Day 2 Grind (Dec 27):** Shifted over to algorithms and hashing. Swept all **8 `programming` challenges** capped by `No Common ground` (800) and `Fault Domain` (1,000), knocked out **9 `hash puzzles`** through `Hash Puzzles 12` (1,000), and wrapped up with `Stonkfish` (400), `Hash Puzzles 9` (700), and `FEEDBACK` at 1:47 AM on Dec 28.
 
 ---
 

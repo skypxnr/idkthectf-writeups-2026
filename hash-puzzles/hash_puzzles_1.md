@@ -22,7 +22,7 @@ where `<nonce>` is a decimal integer in the range $[0, 20000000]$ with no leadin
 
 ## Approach
 
-Because the search space is bounded to $20{,}000{,}001$ possible candidates, this is a straightforward brute-force search. Hashing ~20 million short ASCII strings with SHA-256 takes only a few seconds on a modern CPU (and even less using multiprocessing or a compiled language like C/Rust).
+Because the search space is bounded to $20{,}000{,}001$ possible candidates, you can just brute-force it. Hashing ~20 million short ASCII strings with SHA-256 takes only a few seconds on a modern CPU (and even less using multiprocessing or a compiled language like C/Rust).
 
 ### Solve Script
 
