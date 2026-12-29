@@ -5,7 +5,7 @@
 ![Rank](https://img.shields.io/badge/Rank-33rd-gold?style=for-the-badge)
 ![Points](https://img.shields.io/badge/Points-24%2C244-blue?style=for-the-badge)
 ![Solves](https://img.shields.io/badge/Solves-76-success?style=for-the-badge)
-![Writeups](https://img.shields.io/badge/Writeups-41%20%2F%2076%20(53.9%25)-informational?style=for-the-badge)
+![Writeups](https://img.shields.io/badge/Writeups-52%20%2F%2076%20(68.4%25)-informational?style=for-the-badge)
 
 > **idktheCTF 2026** · **December 26–28, 2026** · **4-Member Squad** · [Official Challenges](https://ctf.idktheflag.sh/challenges)
 
@@ -47,20 +47,20 @@ Our team's solve log and writeups from [idktheCTF 2026](https://ctf.idktheflag.s
 
 | Category | Solves | Points | Writeups | Coverage |
 | :--- | ---: | ---: | ---: | ---: |
-| `crypto` | 26 | 5,500 | 16 / 26 | 61.5% |
+| `crypto` | 26 | 5,500 | 21 / 26 | 80.8% |
 | `hash puzzles` | 9 | 5,400 | 6 / 9 | 66.7% |
-| `programming` | 8 | 3,600 | 3 / 8 | 37.5% |
-| `rev` | 10 | 3,400 | 7 / 10 | 70.0% |
-| `misc/forensics` | 9 | 2,700 | 3 / 9 | 33.3% |
+| `programming` | 8 | 3,600 | 4 / 8 | 50.0% |
+| `rev` | 10 | 3,400 | 9 / 10 | 90.0% |
+| `misc/forensics` | 9 | 2,700 | 6 / 9 | 66.7% |
 | `OSINT` | 8 | 1,750 | 3 / 8 | 37.5% |
 | `feedback` *(uncategorized)* | 1 | 1,234 | 0 / 1 | — |
 | `forensics` | 1 | 300 | 1 / 1 | 100.0% |
 | `pwn` | 1 | 200 | 1 / 1 | 100.0% |
 | `web` | 1 | 100 | 1 / 1 | 100.0% |
 | `misc` | 2 | 60 | 0 / 2 | 0.0% |
-| **Total** | **76** | **24,244** | **41 / 76** | **53.9%** |
+| **Total** | **76** | **24,244** | **52 / 76** | **68.4%** |
 
-Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground` (800), `Hash Puzzles 8` (600), `Ghost Machine` (500), `SigmaHash` (500), `Nighttime Shift` (500).
+Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground` (800), `Hash Puzzles 8` (600), `Hash Puzzles 4` (400), `Mahlzeit` (400).
 
 ---
 
@@ -90,20 +90,20 @@ Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground`
 | Laurel_Wreath | 100 | Dec 26, 11:22 AM | — |
 | First_Cryptanalysis | 100 | Dec 26, 11:25 AM | — |
 | Multiple_Ciphers | 100 | Dec 26, 11:28 AM | — |
-| Square_and_Fair | 200 | Dec 26, 11:33 AM | — |
-| Pentimento | 300 | Dec 26, 11:37 AM | — |
+| Square_and_Fair | 200 | Dec 26, 11:33 AM | [square-and-fair.md](crypto/square-and-fair.md) |
+| Pentimento | 300 | Dec 26, 11:37 AM | [pentimento.md](crypto/pentimento.md) |
 | vernamvernamvernam | 200 | Dec 26, 12:43 PM | [vernam.md](crypto/vernam.md) |
 | ADFGX_V2 | 200 | Dec 26, 2:00 PM | [ADFGX_V2.md](crypto/ADFGX_V2.md) |
 | Hill_Climbing | 200 | Dec 26, 4:53 PM | [hill-climbing.md](crypto/hill-climbing.md) |
-| Personal_Bombe | 200 | Dec 26, 5:12 PM | — |
-| Smooth_Paint | 200 | Dec 26, 5:27 PM | — |
+| Personal_Bombe | 200 | Dec 26, 5:12 PM | [personal_bombe.md](crypto/personal_bombe.md) |
+| Smooth_Paint | 200 | Dec 26, 5:27 PM | [smooth-paint.md](crypto/smooth-paint.md) |
 | Polyleak | 200 | Dec 26, 5:36 PM | [polyleak.md](crypto/polyleak.md) |
 | Committee_Uprising | 300 | Dec 26, 6:00 PM | [Committee_Uprising.md](crypto/Committee_Uprising.md) |
 | Hidden Song | 400 | Dec 26, 6:24 PM | [Hidden_Song.md](crypto/Hidden_Song.md) |
 | Infinite Compression | 400 | Dec 26, 7:03 PM | [Infinite-Compression.md](crypto/Infinite-Compression.md) |
 | ternary-ring | 100 | Dec 27, 11:06 AM | [ternary-ring.md](crypto/ternary-ring.md) |
 | OTP Reuses Time | 300 | Dec 27, 11:10 AM | [otp-reuses-time.md](crypto/otp-reuses-time.md) |
-| Stonkfish | 400 | Dec 27, 8:41 PM | — |
+| Stonkfish | 400 | Dec 27, 8:41 PM | [stonkfish.md](crypto/stonkfish.md) |
 
 ### Hash Puzzles (`hash-puzzles/`)
 
@@ -125,7 +125,7 @@ Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground`
 | :--- | ---: | :--- | :--- |
 | Bad Ledger | 100 | Dec 27, 10:26 AM | [Bad_Ledger.md](programming/Bad_Ledger.md) |
 | Dead Reckoning | 200 | Dec 27, 10:42 AM | — |
-| Nighttime Shift | 500 | Dec 27, 11:56 AM | — |
+| Nighttime Shift | 500 | Dec 27, 11:56 AM | [night-time-shift.md](programming/night-time-shift.md) |
 | Temporary Friends | 400 | Dec 27, 11:59 AM | [temporary_friends.md](programming/temporary_friends.md) |
 | Garbage Day | 300 | Dec 27, 12:13 PM | — |
 | String Surgery | 300 | Dec 27, 1:09 PM | — |
@@ -141,8 +141,8 @@ Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground`
 | optimization2 | 200 | Dec 26, 10:09 AM | [optimization-2.md](rev/optimization-2.md) |
 | optimization3 | 300 | Dec 26, 10:10 AM | [optimization-3.md](rev/optimization-3.md) |
 | optimizationfast | 500 | Dec 26, 10:12 AM | [optimization-fast.md](rev/optimization-fast.md) |
-| Ghost Machine | 500 | Dec 26, 11:55 AM | — |
-| SigmaHash | 500 | Dec 26, 12:01 PM | — |
+| Ghost Machine | 500 | Dec 26, 11:55 AM | [ghost-machine.md](rev/ghost-machine.md) |
+| SigmaHash | 500 | Dec 26, 12:01 PM | [sigma-hash.md](rev/sigma-hash.md) |
 | M1cro$oft | 500 | Dec 26, 12:59 PM | [M1cro$oft.md](rev/M1cro$oft.md) |
 | Resonance | 400 | Dec 26, 2:19 PM | [resonance.md](rev/resonance.md) |
 | poisoned symbol server | 300 | Dec 27, 10:27 AM | — |
@@ -166,9 +166,9 @@ Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground`
 | :--- | :--- | ---: | :--- | :--- |
 | Rules | `misc` | 10 | Dec 26, 9:59 AM | — |
 | Easy Math | `misc` | 50 | Dec 26, 10:00 AM | — |
-| The fastest runner receives the crown | `misc/forensics` | 300 | Dec 26, 11:47 AM | — |
-| CinaaaROokit | `misc/forensics` | 200 | Dec 26, 12:09 PM | — |
-| The Grass is not Green | `misc/forensics` | 200 | Dec 26, 12:10 PM | — |
+| The fastest runner receives the crown | `misc/forensics` | 300 | Dec 26, 11:47 AM | [the-fastest-runner.md](forensics/the-fastest-runner.md) |
+| CinaaaROokit | `misc/forensics` | 200 | Dec 26, 12:09 PM | [cinaa-R0otkit.md](forensics/cinaa-R0otkit.md) |
+| The Grass is not Green | `misc/forensics` | 200 | Dec 26, 12:10 PM | [grass-is-not-green.md](forensics/grass-is-not-green.md) |
 | Insanity Check | `misc/forensics` | 400 | Dec 26, 12:13 PM | [Insanity-check.md](misc/Insanity-check.md) |
 | Come on.. not Island Man again! | `misc/forensics` | 300 | Dec 26, 12:17 PM | [come-on..not-The-Island-man-again!.md](misc/come-on..not-The-Island-man-again!.md) |
 | entropy | `misc/forensics` | 500 | Dec 26, 12:27 PM | [entropy.md](misc/entropy.md) |
@@ -275,14 +275,14 @@ Big solves still missing writeups: `Hash Puzzles 12` (1,000), `No Common ground`
 ```text
 idkthectf-writeups-2026/
 ├── assets/         # README banner image
-├── crypto/         # Cryptography writeups (16)
-├── forensics/      # Forensics writeups (1)
+├── crypto/         # Cryptography writeups (21)
+├── forensics/      # Forensics & misc/forensics writeups (4)
 ├── hash-puzzles/   # Hash Puzzles series writeups (6)
 ├── misc/           # Misc & misc/forensics writeups (3)
 ├── OSINT/          # Open-source intelligence writeups (3)
-├── programming/    # Algorithmic / competitive programming writeups (3)
+├── programming/    # Algorithmic / competitive programming writeups (4)
 ├── pwn/            # Binary exploitation writeups (1)
-├── rev/            # Reverse engineering writeups (7)
+├── rev/            # Reverse engineering writeups (9)
 ├── web/            # Web exploitation writeups (1)
 └── README.md
 ```
